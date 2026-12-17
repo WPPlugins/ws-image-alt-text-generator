@@ -1,0 +1,579 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: WS Image Alt Text Generator 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/ws-image-alt-text-generator\n"
+"POT-Creation-Date: 2026-11-10T18:01:35+00:00\n"
+"PO-Revision-Date: 2026-11-10 12:00+0000\n"
+"Last-Translator: Winning Solutions <support@winning-solutions.de>\n"
+"Language-Team: Spanish\n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: ws-image-alt-text-generator\n"
+"X-Generator: build-locale-po.mjs\n"
+
+#. Plugin Name of the plugin
+#: ws-image-alt-text-generator.php
+msgid "WS Image Alt Text Generator – AI Auto Alt Text for SEO & Accessibility"
+msgstr "WS Image Alt Text Generator – Texto alternativo automático con IA para SEO y accesibilidad"
+
+#. Plugin URI of the plugin
+#: ws-image-alt-text-generator.php
+msgid "https://www.alt-text-generator.com"
+msgstr "https://www.alt-text-generator.com"
+
+#. Description of the plugin
+#: ws-image-alt-text-generator.php
+msgid "AI image alt text generator for WordPress. Auto-generate and bulk-update alt text in the media library. Works with Yoast SEO and Rank Math."
+msgstr "Generador de texto alternativo de imágenes con IA para WordPress. Genera y actualiza en masa el texto alternativo en la biblioteca de medios. Compatible con Yoast SEO y Rank Math."
+
+#. Author of the plugin
+#: ws-image-alt-text-generator.php
+msgid "Winning Solutions - Nagel & Mäder GbR"
+msgstr "Winning Solutions - Nagel & Mäder GbR"
+
+#. Author URI of the plugin
+#: ws-image-alt-text-generator.php
+msgid "https://www.winning-solutions.de"
+msgstr "https://www.winning-solutions.de"
+
+#: includes/class-wsimgaltgen-admin.php:76
+msgid "WS Image Alt Text Generator Warning:"
+msgstr "WS Image Alt Text Generator – Advertencia:"
+
+#: includes/class-wsimgaltgen-admin.php:79
+msgid "Your server does not have the <strong>cURL</strong> PHP extension enabled, and <code>allow_url_fopen</code> is disabled. The plugin relies on one of these to facilitate quick communication with the image processing service. Please contact your hosting provider to enable the cURL extension for best performance, or enable <code>allow_url_fopen</code> in your <code>php.ini</code> file. Note: If both are not available, the plugin will fall back to attempting a direct socket connection. This may fail, but it may also still work."
+msgstr "Tu servidor no tiene habilitada la extensión PHP <strong>cURL</strong> y <code>allow_url_fopen</code> está desactivado. El plugin necesita una de estas opciones para comunicarse rápidamente con el servicio de procesamiento de imágenes. Contacta con tu proveedor de alojamiento para habilitar la extensión cURL y obtener el mejor rendimiento, o activa <code>allow_url_fopen</code> en tu archivo <code>php.ini</code>. Nota: si ninguna de las dos está disponible, el plugin intentará una conexión de socket directa. Esto puede fallar, pero también puede funcionar."
+
+#: includes/class-wsimgaltgen-admin.php:178
+msgid "Unavailable"
+msgstr "No disponible"
+
+#: includes/class-wsimgaltgen-admin.php:184
+msgid "Generating alt-text..."
+msgstr "Generando texto alternativo…"
+
+#: includes/class-wsimgaltgen-admin.php:185
+msgid "Remaining: "
+msgstr "Restante: "
+
+#: includes/class-wsimgaltgen-admin.php:186
+msgid "Completed: "
+msgstr "Completado: "
+
+#: includes/class-wsimgaltgen-admin.php:187
+msgid "Stop Processing"
+msgstr "Detener procesamiento"
+
+#: includes/class-wsimgaltgen-admin.php:188
+msgid "Processing stopped"
+msgstr "Procesamiento detenido"
+
+#: includes/class-wsimgaltgen-admin.php:189
+msgid "All images processed successfully!"
+msgstr "¡Todas las imágenes se han procesado correctamente!"
+
+#: includes/class-wsimgaltgen-admin.php:190
+msgid "Are you sure you want to deactivate this API key? This action cannot be undone."
+msgstr "¿Seguro que quieres desactivar esta clave API? Esta acción no se puede deshacer."
+
+#: includes/class-wsimgaltgen-admin.php:191
+msgid "Deactivating..."
+msgstr "Desactivando…"
+
+#: includes/class-wsimgaltgen-admin.php:192
+msgid "Error deactivating API key"
+msgstr "Error al desactivar la clave API"
+
+#: includes/class-wsimgaltgen-admin.php:193
+msgid "Please select at least one image."
+msgstr "Selecciona al menos una imagen."
+
+#: includes/class-wsimgaltgen-admin.php:194
+msgid "Generating images... please wait"
+msgstr "Generando imágenes… por favor, espera"
+
+#: includes/class-wsimgaltgen-admin.php:195
+msgid "Generating..."
+msgstr "Generando…"
+
+#: includes/class-wsimgaltgen-admin.php:196
+msgid "Please do not close this page while generating..."
+msgstr "No cierres esta página mientras se genera…"
+
+#: includes/class-wsimgaltgen-admin.php:197
+msgid "Successfully generated and updated alt text and title!<br>PLEASE RELOAD THE PAGE"
+msgstr "¡Texto alternativo y título generados y actualizados correctamente!<br>RECARGA LA PÁGINA"
+
+#: includes/class-wsimgaltgen-admin.php:198
+msgid "✓ Keywords have been used to enhance the alt text"
+msgstr "✓ Se han utilizado palabras clave para mejorar el texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:199
+msgid "Keywords have been used to enhance the alt text"
+msgstr "Se han utilizado palabras clave para mejorar el texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:200
+msgid "ℹ️ No keywords were found to enhance the alt text"
+msgstr "ℹ️ No se encontraron palabras clave para mejorar el texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:201
+msgid "No keywords were found to enhance the alt text"
+msgstr "No se encontraron palabras clave para mejorar el texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:202
+msgid "Keywords found"
+msgstr "Palabras clave encontradas"
+
+#: includes/class-wsimgaltgen-admin.php:203 includes/class-wsimgaltgen-admin.php:279 includes/class-wsimgaltgen-image-processor.php:192
+msgid "No keywords found"
+msgstr "No se encontraron palabras clave"
+
+#: includes/class-wsimgaltgen-admin.php:204
+msgid "Error: "
+msgstr "Error: "
+
+#: includes/class-wsimgaltgen-admin.php:205
+msgid "Failed to generate alt text. Please try again."
+msgstr "No se pudo generar el texto alternativo. Inténtalo de nuevo."
+
+#: includes/class-wsimgaltgen-admin.php:206 includes/class-wsimgaltgen-admin.php:315 includes/class-wsimgaltgen-admin.php:338 includes/class-wsimgaltgen-settings.php:596
+msgid "Generate Alt Text"
+msgstr "Generar texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:207
+msgid "Are you sure you want to clear the upload queue? This will remove all pending images from automatic processing."
+msgstr "¿Seguro que quieres vaciar la cola de subida? Esto eliminará todas las imágenes pendientes del procesamiento automático."
+
+#: includes/class-wsimgaltgen-admin.php:208
+msgid "Clearing..."
+msgstr "Vaciando…"
+
+#: includes/class-wsimgaltgen-admin.php:209 includes/class-wsimgaltgen-settings.php:519
+msgid "Save API key"
+msgstr "Guardar clave API"
+
+#: includes/class-wsimgaltgen-admin.php:210
+msgid "Saving API key..."
+msgstr "Guardando clave API…"
+
+#: includes/class-wsimgaltgen-admin.php:211 includes/class-wsimgaltgen-api.php:292
+msgid "Not enough credits available to generate alt text. Please add credits or try again later."
+msgstr "No hay créditos suficientes para generar texto alternativo. Añade créditos o inténtalo de nuevo más tarde."
+
+#: includes/class-wsimgaltgen-admin.php:212 includes/class-wsimgaltgen-api.php:279
+msgid "Invalid API key. Please check your API key and try again."
+msgstr "Clave API no válida. Comprueba tu clave API e inténtalo de nuevo."
+
+#. translators: 1: number of images that succeeded, 2: number of selected images, 3: number of images that failed.
+#: includes/class-wsimgaltgen-admin.php:214
+#, php-format
+msgid "%1$s of %2$s images succeeded; %3$s failed."
+msgstr "%1$s de %2$s imágenes correctas; %3$s fallidas."
+
+#: includes/class-wsimgaltgen-admin.php:215
+msgid "Bulk processing stopped: not enough credits available."
+msgstr "Procesamiento masivo detenido: no hay créditos suficientes."
+
+#: includes/class-wsimgaltgen-admin.php:216
+msgid "Bulk alt text generation progress"
+msgstr "Progreso de la generación masiva de texto alternativo"
+
+#: includes/class-wsimgaltgen-admin.php:298
+msgid "Keywords:"
+msgstr "Palabras clave:"
+
+#: includes/class-wsimgaltgen-admin.php:320
+msgid "Alt text generation"
+msgstr "Generación de texto alternativo"
+
+#: includes/class-wsimgaltgen-api.php:312
+msgid "The image service encountered an error while processing your image. Please try again later."
+msgstr "El servicio de imágenes ha encontrado un error al procesar tu imagen. Inténtalo de nuevo más tarde."
+
+#: includes/class-wsimgaltgen-api.php:316
+msgid "Could not authenticate with the image service. Please check your API key and try again."
+msgstr "No se pudo autenticar con el servicio de imágenes. Comprueba tu clave API e inténtalo de nuevo."
+
+#. translators: %s: HTTP status code
+#: includes/class-wsimgaltgen-api.php:325
+#, php-format
+msgid "API returned status code: %s"
+msgstr "La API devolvió el código de estado: %s"
+
+#: includes/class-wsimgaltgen-api.php:340 includes/class-wsimgaltgen-api.php:557
+msgid "API error: Invalid response format from server."
+msgstr "Error de API: formato de respuesta del servidor no válido."
+
+#: includes/class-wsimgaltgen-api.php:397
+msgid "Unknown error"
+msgstr "Error desconocido"
+
+#: includes/class-wsimgaltgen-auto-upload.php:452 includes/class-wsimgaltgen-image-processor.php:125
+msgid "API key not configured"
+msgstr "Clave API no configurada"
+
+#: includes/class-wsimgaltgen-auto-upload.php:457 includes/class-wsimgaltgen-image-processor.php:130
+msgid "Could not get attachment URL"
+msgstr "No se pudo obtener la URL del adjunto"
+
+#. translators: %s: error message.
+#: includes/class-wsimgaltgen-auto-upload.php:514 includes/class-wsimgaltgen-image-processor.php:186
+#, php-format
+msgid "Failed to update image: %s"
+msgstr "No se pudo actualizar la imagen: %s"
+
+#: includes/class-wsimgaltgen-image-processor.php:36 includes/class-wsimgaltgen-image-processor.php:215 includes/class-wsimgaltgen-image-processor.php:250
+msgid "Invalid attachment ID or not an image"
+msgstr "ID de adjunto no válido o no es una imagen"
+
+#: includes/class-wsimgaltgen-image-processor.php:40
+msgid "API response must be an array"
+msgstr "La respuesta de la API debe ser un array"
+
+#: includes/class-wsimgaltgen-image-processor.php:51
+msgid "API response missing required fields"
+msgstr "La respuesta de la API no contiene los campos obligatorios"
+
+#: includes/class-wsimgaltgen-image-processor.php:203 includes/class-wsimgaltgen-image-processor.php:238 includes/class-wsimgaltgen-settings.php:367 includes/class-wsimgaltgen-settings.php:390
+msgid "Security check failed"
+msgstr "La comprobación de seguridad ha fallado"
+
+#: includes/class-wsimgaltgen-image-processor.php:208 includes/class-wsimgaltgen-image-processor.php:243 includes/class-wsimgaltgen-settings.php:372 includes/class-wsimgaltgen-settings.php:396
+msgid "Unauthorized access"
+msgstr "Acceso no autorizado"
+
+#: includes/class-wsimgaltgen-image-processor.php:220 includes/class-wsimgaltgen-image-processor.php:255
+msgid "You do not have permission to edit this image"
+msgstr "No tienes permiso para editar esta imagen"
+
+#: includes/class-wsimgaltgen-privacy.php:32
+msgid "Image Alt Text Generator by Winning Solutions"
+msgstr "Image Alt Text Generator de Winning Solutions"
+
+#: includes/class-wsimgaltgen-privacy.php:33
+msgid "When using this plugin, your image data is sent to the Winning Solutions API service for AI-powered alt text generation. This includes:"
+msgstr "Al usar este plugin, los datos de tus imágenes se envían al servicio API de Winning Solutions para la generación de texto alternativo con IA. Esto incluye:"
+
+#: includes/class-wsimgaltgen-privacy.php:35
+msgid "Image URLs for processing"
+msgstr "URL de imágenes para el procesamiento"
+
+#: includes/class-wsimgaltgen-privacy.php:36
+msgid "Image content for analysis by AI models"
+msgstr "Contenido de imagen para el análisis por modelos de IA"
+
+#: includes/class-wsimgaltgen-privacy.php:37
+msgid "Your language setting and, if SEO keywords are enabled, the focus keywords of content that uses the image"
+msgstr "Tu ajuste de idioma y, si las palabras clave SEO están activadas, las palabras clave principales del contenido que usa la imagen"
+
+#: includes/class-wsimgaltgen-privacy.php:39
+msgid "No personal user data is collected or stored. Your API key is used only to authenticate requests to the service."
+msgstr "No se recopilan ni almacenan datos personales de usuario. Tu clave API solo se utiliza para autenticar las solicitudes al servicio."
+
+#: includes/class-wsimgaltgen-privacy.php:40
+msgid "For more information about our privacy practices, please visit:"
+msgstr "Para más información sobre nuestras prácticas de privacidad, visita:"
+
+#: includes/class-wsimgaltgen-privacy.php:44 includes/class-wsimgaltgen-settings.php:69 includes/class-wsimgaltgen-settings.php:70
+msgid "WS Image Alt Text Generator"
+msgstr "WS Image Alt Text Generator"
+
+#: includes/class-wsimgaltgen-settings.php:253
+msgid "Image Alt Text Generator:"
+msgstr "Image Alt Text Generator:"
+
+#: includes/class-wsimgaltgen-settings.php:256
+msgid "Update API Key"
+msgstr "Actualizar clave API"
+
+#: includes/class-wsimgaltgen-settings.php:287
+msgid "API key cannot be empty."
+msgstr "La clave API no puede estar vacía."
+
+#. translators: %s: error message returned by the API.
+#: includes/class-wsimgaltgen-settings.php:309
+#, php-format
+msgid "Invalid API key: %s"
+msgstr "Clave API no válida: %s"
+
+#: includes/class-wsimgaltgen-settings.php:324
+msgid "API key validated successfully!"
+msgstr "¡Clave API validada correctamente!"
+
+#. translators: %s: number of available credits.
+#: includes/class-wsimgaltgen-settings.php:327
+#, php-format
+msgid " Available credits: %s"
+msgstr " Créditos disponibles: %s"
+
+#: includes/class-wsimgaltgen-settings.php:402
+msgid "No API key found to deactivate"
+msgstr "No se encontró ninguna clave API para desactivar"
+
+#: includes/class-wsimgaltgen-settings.php:418
+msgid "API key deactivated successfully"
+msgstr "Clave API desactivada correctamente"
+
+#: includes/class-wsimgaltgen-settings.php:428
+msgid "English"
+msgstr "Inglés"
+
+#: includes/class-wsimgaltgen-settings.php:429
+msgid "German"
+msgstr "Alemán"
+
+#: includes/class-wsimgaltgen-settings.php:430
+msgid "Spanish"
+msgstr "Español"
+
+#: includes/class-wsimgaltgen-settings.php:431
+msgid "French"
+msgstr "Francés"
+
+#: includes/class-wsimgaltgen-settings.php:432
+msgid "Italian"
+msgstr "Italiano"
+
+#: includes/class-wsimgaltgen-settings.php:433
+msgid "Portuguese"
+msgstr "Portugués"
+
+#: includes/class-wsimgaltgen-settings.php:434
+msgid "Dutch"
+msgstr "Neerlandés"
+
+#: includes/class-wsimgaltgen-settings.php:435
+msgid "Polish"
+msgstr "Polaco"
+
+#: includes/class-wsimgaltgen-settings.php:436
+msgid "Russian"
+msgstr "Ruso"
+
+#: includes/class-wsimgaltgen-settings.php:437
+msgid "Japanese"
+msgstr "Japonés"
+
+#: includes/class-wsimgaltgen-settings.php:438
+msgid "Chinese"
+msgstr "Chino"
+
+#: includes/class-wsimgaltgen-settings.php:439
+msgid "Korean"
+msgstr "Coreano"
+
+#: includes/class-wsimgaltgen-settings.php:440
+msgid "Arabic"
+msgstr "Árabe"
+
+#: includes/class-wsimgaltgen-settings.php:441
+msgid "Turkish"
+msgstr "Turco"
+
+#: includes/class-wsimgaltgen-settings.php:442
+msgid "Hindi"
+msgstr "Hindi"
+
+#: includes/class-wsimgaltgen-settings.php:443
+msgid "Swedish"
+msgstr "Sueco"
+
+#: includes/class-wsimgaltgen-settings.php:444
+msgid "Danish"
+msgstr "Danés"
+
+#: includes/class-wsimgaltgen-settings.php:445
+msgid "Finnish"
+msgstr "Finés"
+
+#: includes/class-wsimgaltgen-settings.php:446
+msgid "Norwegian"
+msgstr "Noruego"
+
+#: includes/class-wsimgaltgen-settings.php:447
+msgid "Czech"
+msgstr "Checo"
+
+#: includes/class-wsimgaltgen-settings.php:448
+msgid "Hungarian"
+msgstr "Húngaro"
+
+#: includes/class-wsimgaltgen-settings.php:449
+msgid "Romanian"
+msgstr "Rumano"
+
+#: includes/class-wsimgaltgen-settings.php:450
+msgid "Greek"
+msgstr "Griego"
+
+#: includes/class-wsimgaltgen-settings.php:451
+msgid "Thai"
+msgstr "Tailandés"
+
+#: includes/class-wsimgaltgen-settings.php:452
+msgid "Vietnamese"
+msgstr "Vietnamita"
+
+#: includes/class-wsimgaltgen-settings.php:453
+msgid "Ukrainian"
+msgstr "Ucraniano"
+
+#: includes/class-wsimgaltgen-settings.php:454
+msgid "Indonesian"
+msgstr "Indonesio"
+
+#: includes/class-wsimgaltgen-settings.php:455
+msgid "Malay"
+msgstr "Malayo"
+
+#: includes/class-wsimgaltgen-settings.php:456
+msgid "Hebrew"
+msgstr "Hebreo"
+
+#: includes/class-wsimgaltgen-settings.php:457
+msgid "Bulgarian"
+msgstr "Búlgaro"
+
+#: includes/class-wsimgaltgen-settings.php:487
+msgid "Auto Alt Text by Winning Solutions"
+msgstr "Auto Alt Text de Winning Solutions"
+
+#: includes/class-wsimgaltgen-settings.php:488 includes/class-wsimgaltgen-settings.php:680
+msgid "(opens in a new tab)"
+msgstr "(se abre en una nueva pestaña)"
+
+#: includes/class-wsimgaltgen-settings.php:496
+msgid "API Settings"
+msgstr "Ajustes de API"
+
+#: includes/class-wsimgaltgen-settings.php:497
+msgid "Enter your API key to activate the service"
+msgstr "Introduce tu clave API para activar el servicio"
+
+#: includes/class-wsimgaltgen-settings.php:501
+msgid "API Key"
+msgstr "Clave API"
+
+#: includes/class-wsimgaltgen-settings.php:513
+msgid "Enter your API key"
+msgstr "Introduce tu clave API"
+
+#: includes/class-wsimgaltgen-settings.php:522
+msgid "Deactivate API Key"
+msgstr "Desactivar clave API"
+
+#: includes/class-wsimgaltgen-settings.php:526
+msgid "Enter the API key provided by Image Alt Text Generator"
+msgstr "Introduce la clave API proporcionada por Image Alt Text Generator"
+
+#: includes/class-wsimgaltgen-settings.php:531
+msgid "Available Credits:"
+msgstr "Créditos disponibles:"
+
+#: includes/class-wsimgaltgen-settings.php:542
+msgid "Language Settings"
+msgstr "Ajustes de idioma"
+
+#: includes/class-wsimgaltgen-settings.php:543
+msgid "Choose the language for generated text"
+msgstr "Elige el idioma del texto generado"
+
+#: includes/class-wsimgaltgen-settings.php:547
+msgid "Language"
+msgstr "Idioma"
+
+#: includes/class-wsimgaltgen-settings.php:565
+msgid "Generation Settings"
+msgstr "Ajustes de generación"
+
+#: includes/class-wsimgaltgen-settings.php:566
+msgid "Choose which fields should be generated"
+msgstr "Elige qué campos deben generarse"
+
+#: includes/class-wsimgaltgen-settings.php:579
+msgid "Generate Title"
+msgstr "Generar título"
+
+#: includes/class-wsimgaltgen-settings.php:582
+msgid "Generate image titles automatically"
+msgstr "Generar títulos de imagen automáticamente"
+
+#: includes/class-wsimgaltgen-settings.php:599
+msgid "Generate alt text for better accessibility and SEO"
+msgstr "Generar texto alternativo para mejorar la accesibilidad y el SEO"
+
+#: includes/class-wsimgaltgen-settings.php:613
+msgid "Generate Description"
+msgstr "Generar descripción"
+
+#: includes/class-wsimgaltgen-settings.php:616
+msgid "Generate image descriptions"
+msgstr "Generar descripciones de imagen"
+
+#: includes/class-wsimgaltgen-settings.php:630
+msgid "Generate Caption"
+msgstr "Generar leyenda"
+
+#: includes/class-wsimgaltgen-settings.php:633
+msgid "Generate short image captions (one sentence that appears below the image)"
+msgstr "Generar leyendas cortas de imagen (una frase que aparece debajo de la imagen)"
+
+#: includes/class-wsimgaltgen-settings.php:647
+msgid "Use SEO Keywords"
+msgstr "Usar palabras clave SEO"
+
+#: includes/class-wsimgaltgen-settings.php:650
+msgid "Include focus keywords from SEO plugins when generating alt text"
+msgstr "Incluir palabras clave principales de plugins SEO al generar texto alternativo"
+
+#: includes/class-wsimgaltgen-settings.php:664
+msgid "Auto-generate on Upload"
+msgstr "Generar automáticamente al subir"
+
+#: includes/class-wsimgaltgen-settings.php:667
+msgid "Automatically generate alt text when images are uploaded to the media library"
+msgstr "Generar texto alternativo automáticamente cuando se suben imágenes a la biblioteca de medios"
+
+#: includes/class-wsimgaltgen-settings.php:674
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+#: includes/class-wsimgaltgen-settings.php:679
+msgid "Powered by Winning Solutions"
+msgstr "Desarrollado por Winning Solutions"
+
+#. translators: %s: minimum PHP version
+#: ws-image-alt-text-generator.php:38
+#, php-format
+msgid "WS Image Alt Text Generator requires PHP %s or higher."
+msgstr "WS Image Alt Text Generator requiere PHP %s o superior."
+
+#. translators: %s: minimum WordPress version
+#: ws-image-alt-text-generator.php:53
+#, php-format
+msgid "WS Image Alt Text Generator requires WordPress %s or higher."
+msgstr "WS Image Alt Text Generator requiere WordPress %s o superior."
+
+#: ws-image-alt-text-generator.php:71
+msgid "An unexpected error occurred. Please try again."
+msgstr "Se ha producido un error inesperado. Inténtalo de nuevo."
+
+#: ws-image-alt-text-generator.php:99
+msgid "Security token is missing."
+msgstr "Falta el token de seguridad."
+
+#: ws-image-alt-text-generator.php:105
+msgid "Security check failed."
+msgstr "La comprobación de seguridad ha fallado."
+
+#: ws-image-alt-text-generator.php:110
+msgid "You do not have permission to perform this action."
+msgstr "No tienes permiso para realizar esta acción."
+
+#: ws-image-alt-text-generator.php:161
+msgid "Settings"
+msgstr "Ajustes"

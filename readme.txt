@@ -1,28 +1,32 @@
-=== WS Image Alt Text Generator ===
+=== WS Image Alt Text Generator – AI Auto Alt Text for SEO & Accessibility ===
 Contributors: winningsolutions
 Donate link: https://www.winning-solutions.de
-Tags: accessibility, alt text, images, seo, ai
-Requires at least: 5.0
-Tested up to: 6.8
-Stable tag: 1.0.4
-Requires PHP: 7.0
+Tags: alt text, image alt text, media library, bulk, automatic
+Requires at least: 6.3
+Tested up to: 7.2
+Stable tag: 1.1.0
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Automatically generate high-quality, SEO-friendly alt text for your images using AI technology.
+AI image alt text generator for WordPress. Auto-generate and bulk-update alt text in the media library. Works with Yoast SEO and Rank Math.
 
 == Description ==
 
-Image Alt Text Generator by Winning Solutions uses advanced AI to automatically generate accurate and descriptive alt text for your images, improving both accessibility and SEO.
+WS Image Alt Text Generator is an AI image alt text generator for WordPress that automatically creates accurate, descriptive alt text for your media library images — improving accessibility for screen readers and image SEO for search engines.
 
 = Key Features =
 
 * **One-Click Generation**: Generate alt text directly from the media library with a single click
-* **Bulk Processing**: Process multiple images at once with the bulk action feature
+* **Bulk Alt Text Processing**: Bulk generate alt text for multiple images at once with the media library bulk action
 * **Automatic Upload Processing**: Automatically generate alt text for images when they are uploaded to WordPress
 * **Customizable Options**: Choose to generate alt text, titles, and descriptions
 * **Language Support**: Support for multiple languages
-* **WordPress Integration**: Seamlessly integrates with WordPress media library
+* **WordPress Integration**: Seamlessly integrates with the WordPress media library
+
+= SEO Plugin Integration =
+
+Automatically pulls focus keyphrases from Yoast SEO, Rank Math, All in One SEO (AIOSEO), and SEOPress to generate keyword-rich image alt text for better image SEO.
 
 = Benefits =
 
@@ -72,7 +76,7 @@ Yes, the plugin sends image URLs to our API service for processing. The image co
 
 = Is this plugin GDPR compliant? =
 
-Yes, this plugin is designed to be GDPR compliant. We only process image data necessary for alt text generation and do not collect personal data. You can find more information in our [Privacy Policy](https://www.winning-solutions.de/datenschutzerklaerung).
+Yes, this plugin is designed to be GDPR compliant. We only process image data necessary for alt text generation and do not collect personal data. You can find more information in our [Privacy Policy](https://alt-text-generator.com/privacy).
 
 = How accurate is the generated alt text? =
 
@@ -86,14 +90,48 @@ Yes, the plugin generates alt text suggestions that you can edit before saving.
 
 Yes, the plugin includes an automatic upload processing feature that can generate alt text for images as soon as they are uploaded to WordPress. This feature can be enabled or disabled in the plugin settings.
 
+= Can I bulk generate alt text for existing images in the media library? =
+
+Yes. Select multiple images in the WordPress media library and use the bulk action to generate alt text for all selected images at once. You can also generate alt text for a single image with one click.
+
+= Does this plugin work with Yoast SEO or Rank Math? =
+
+Yes. When SEO keyword integration is enabled, the plugin reads focus keyphrases from Yoast SEO, Rank Math, All in One SEO (AIOSEO), and SEOPress to produce more relevant, keyword-rich image alt text.
+
+= Is the generated alt text WCAG-friendly for screen readers? =
+
+Yes. The AI generates concise, descriptive alt text designed for screen reader accessibility and WCAG-friendly image descriptions. We recommend reviewing generated text before publishing.
+
+= Do I need my own OpenAI API key? =
+
+No. This plugin uses your alt-text-generator.com API key and credits — you do not need a separate OpenAI account or API key. Sign up at [alt-text-generator.com](https://www.alt-text-generator.com) for a free API key with limited credits.
+
 == Screenshots ==
 
-1. Settings page with API key configuration
-2. Single image alt text generation
-3. Bulk processing feature
-4. Credits display and management
+1. Plugin settings: Manage your API key and view available credits, choose the language for generated text, and enable image title, alt text, description, and caption generation. Additional switches control SEO keyword usage and automatic generation when images are uploaded.
+2. Generate alt text for a single image: Open an image's attachment details in the WordPress Media Library and use the "Generate Alt Text" button. The panel also reports whether SEO keywords were found for the image.
+3. Bulk generation in the Media Library: In list view, select multiple images, choose "Generate Alt Text" from the Bulk actions menu, and click "Apply" to process the selected images.
+4. Account and subscription plans: On the Image Alt Text Generator service website, review your current plan and credit balance, refresh account information, and compare the Starter, Business, and Pro monthly plans.
 
 == Changelog ==
+
+= 1.1.0 =
+* WordPress 6.3–7.2 and PHP 7.4–8.5 compatibility
+* Security hardening for AJAX error messages and admin output
+* Accessibility improvements (ARIA, keyboard focus, screen reader announcements)
+* Media bulk action PHP fallback when JavaScript bulk handling is unavailable
+* Fixed a fatal error in a debug-only request handler
+* Fixed a JavaScript error in the bulk action fallback
+* Better color contrast and visible focus for buttons, toggles, and status messages
+* Screen readers announce each result only once and can name the progress bar
+* Fewer database queries and remote requests in the admin area
+* The language setting and the API key are now checked before they are saved
+* The plugin removes its scheduled task when you deactivate it
+* Auto-generation on upload now waits for the image sizes, also with browser-side image processing in WordPress 7.1
+* Rank Math keywords now come only from content that uses the image, also for images without a parent post
+* The Generate Alt Text button now works in the media window on all admin screens
+* The credit count updates at least once per minute and after each generation, with fewer requests to the service
+* Code now follows the WordPress Coding Standards
 
 = 1.0.3 =
 * Initial release
@@ -109,7 +147,7 @@ This plugin:
 * Does not collect personal user data
 * Includes a privacy policy statement that you can add to your site's privacy policy
 
-For more details, visit our [Privacy Policy](https://www.winning-solutions.de/datenschutzerklaerung).
+For more details, visit our [Privacy Policy](https://alt-text-generator.com/privacy).
 
 == External services ==
 
@@ -127,7 +165,7 @@ This plugin uses Supabase Edge Functions to connect to OpenAI's ChatGPT API for 
 * When you use the bulk action to process multiple images
 * When automatic processing is enabled and new images are uploaded to WordPress
 * When validating your API key in the settings
-* When checking your API credits (hourly, cached)
+* When checking your API credits (at most once per minute while the settings page is open, and once after each generation)
 
 **Service provider information:**
 * **Primary Service**: Supabase Edge Functions (infrastructure)
